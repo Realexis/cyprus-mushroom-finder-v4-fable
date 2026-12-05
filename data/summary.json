@@ -1,0 +1,4664 @@
+{
+ "title": "Cyprus Mushroom Finder — growing conditions summary",
+ "safety": "Conditions only. Never eat a wild mushroom based on this map, an app or an AI.",
+ "how_to_read": "Scores 0-100 = how good GROWING CONDITIONS are in ~2 km forest zones. v0.3: for each species, habitat x water x temperature x mushroom clock x a season factor, multiplied, so one poor part makes the score poor. The general score is the best species here that is in season that day. It never says a mushroom is there, and never says anything about eating one. Nature reserves are closed and never listed. Each zone's confidence says how much its score needs rain that has not fallen yet: high = it holds on rain that already fell, medium = partly forecast rain, low = mostly forecast rain. Picking rules: no rakes or tools; pick by hand or knife; put the leaf litter back.",
+ "emergency": "Poisoning: call 112. Cyprus Poison Centre: 1401. Do not wait for symptoms.",
+ "weather_run": "2026-12-05",
+ "generated_utc": "2026-12-05T13:27+00:00",
+ "site": "https://realexis.github.io/cyprus-mushroom-finder/",
+ "days": [
+  {
+   "date": "2026-12-05",
+   "weekday": "Saturday",
+   "confidence": "high",
+   "island": {
+    "median_score": 28,
+    "zones_70_plus": 248,
+    "zones_total": 1647
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "3 km SW of Paphos",
+     "spot": 1008,
+     "lat": 34.7608,
+     "lon": 32.4011,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 86% wet; soil about 13 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 5 more days.",
+     "trees": {},
+     "altitude_m": [
+      3,
+      20
+     ],
+     "inputs": {
+      "fill_pct": 85.8,
+      "soil_temp_c": 13.2,
+      "rain_3d_mm": 11.6,
+      "state": 3.0,
+      "left_days": 5.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 2,
+     "where": "8 km NE of Kinousa",
+     "spot": 1117,
+     "lat": 35.069,
+     "lon": 32.589,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 86% wet; soil about 8 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      483,
+      935
+     ],
+     "inputs": {
+      "fill_pct": 86.1,
+      "soil_temp_c": 7.9,
+      "rain_3d_mm": 8.4,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 3,
+     "where": "8 km NW of Kampos",
+     "spot": 1193,
+     "lat": 35.0999,
+     "lon": 32.6801,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 84% wet; soil about 10 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 9 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      238,
+      710
+     ],
+     "inputs": {
+      "fill_pct": 84.2,
+      "soil_temp_c": 10.4,
+      "rain_3d_mm": 6.4,
+      "state": 3.0,
+      "left_days": 9.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 4,
+     "where": "7 km N of Pano Panagia",
+     "spot": 1273,
+     "lat": 34.9818,
+     "lon": 32.6343,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 83% wet; soil about 8 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      595,
+      1018
+     ],
+     "inputs": {
+      "fill_pct": 82.8,
+      "soil_temp_c": 7.6,
+      "rain_3d_mm": 9.3,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 5,
+     "where": "4 km S of Xyliatos",
+     "spot": 1574,
+     "lat": 34.9962,
+     "lon": 33.0547,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 85% wet; soil about 8 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 3 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      601,
+      973
+     ],
+     "inputs": {
+      "fill_pct": 84.6,
+      "soil_temp_c": 7.7,
+      "rain_3d_mm": 5.4,
+      "state": 3.0,
+      "left_days": 3.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    }
+   ],
+   "species": {
+    "aca": {
+     "label": "good conditions for Agaricus campestris (field mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Mar",
+     "top_zones": [
+      {
+       "where": "2 km S of Gourri",
+       "spot": 1578,
+       "lat": 34.9429,
+       "lon": 33.1621,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "bae": {
+     "label": "good conditions for Boletus aereus / edulis (bronze bolete / cep) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 61,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 48,
+       "confidence": "high"
+      },
+      {
+       "where": "Dierona",
+       "spot": 1397,
+       "lat": 34.825,
+       "lon": 33.1159,
+       "score": 47,
+       "confidence": "high"
+      }
+     ]
+    },
+    "cco": {
+     "label": "good conditions for Coprinus comatus (shaggy ink cap) habitat",
+     "in_season": true,
+     "season": "Nov-Apr",
+     "top_zones": [
+      {
+       "where": "2 km S of Gourri",
+       "spot": 1578,
+       "lat": 34.9429,
+       "lon": 33.1621,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "6 km W of Kampos",
+       "spot": 1191,
+       "lat": 35.0595,
+       "lon": 32.6743,
+       "score": 100,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lnu": {
+     "label": "good conditions for Lepista nuda (wood blewit) habitat",
+     "in_season": true,
+     "season": "Nov-Feb",
+     "top_zones": [
+      {
+       "where": "9 km E of Kinousa",
+       "spot": 1113,
+       "lat": 35.0472,
+       "lon": 32.6003,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km NW of Kampos",
+       "spot": 1152,
+       "lat": 35.0564,
+       "lon": 32.7028,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km N of Pano Panagia",
+       "spot": 1285,
+       "lat": 34.96,
+       "lon": 32.6456,
+       "score": 100,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": true,
+     "season": "Sep-Nov",
+     "top_zones": [
+      {
+       "where": "4 km E of Farmakas",
+       "spot": 1411,
+       "lat": 34.9211,
+       "lon": 33.1733,
+       "score": 42,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Askas",
+       "spot": 1363,
+       "lat": 34.9123,
+       "lon": 33.0712,
+       "score": 33,
+       "confidence": "high"
+      },
+      {
+       "where": "Fini",
+       "spot": 1606,
+       "lat": 34.8975,
+       "lon": 32.8385,
+       "score": 27,
+       "confidence": "high"
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": true,
+     "season": "Feb-Apr",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Rizokarpaso",
+       "spot": 10,
+       "lat": 35.6107,
+       "lon": 34.4197,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "pfe": {
+     "label": "good conditions for Pleurotus eryngii var. ferulae (fennel king oyster) habitat",
+     "in_season": true,
+     "season": "Oct-Apr",
+     "top_zones": [
+      {
+       "where": "Bellapais",
+       "spot": 374,
+       "lat": 35.3112,
+       "lon": 33.3471,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km SW of Paphos",
+       "spot": 1008,
+       "lat": 34.7608,
+       "lon": 32.4011,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km N of Neo Chorio",
+       "spot": 1325,
+       "lat": 35.0533,
+       "lon": 32.3556,
+       "score": 100,
+       "confidence": "high"
+      }
+     ]
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (white brittlegill) habitat",
+     "in_season": true,
+     "season": "Sep-Oct",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "slu": {
+     "label": "good conditions for Suillus (slippery Jacks) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "6 km W of Kampos",
+       "spot": 1191,
+       "lat": 35.0595,
+       "lon": 32.6743,
+       "score": 100,
+       "confidence": "high"
+      }
+     ]
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "4 km S of Xyliatos",
+       "spot": 1574,
+       "lat": 34.9962,
+       "lon": 33.0547,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "7 km N of Pano Panagia",
+       "spot": 1273,
+       "lat": 34.9818,
+       "lon": 32.6343,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "11 km NW of Tsakistra",
+       "spot": 1118,
+       "lat": 35.0658,
+       "lon": 32.6175,
+       "score": 99,
+       "confidence": "high"
+      }
+     ]
+    },
+    "ter": {
+     "label": "good conditions for Terfezia (desert truffle) habitat",
+     "in_season": true,
+     "season": "Feb-Mar",
+     "top_zones": [
+      {
+       "where": "5 km NE of Galinoporni",
+       "spot": 2,
+       "lat": 35.5595,
+       "lon": 34.3392,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "xer": {
+     "label": "good conditions for Xerocomus subtomentosus / chrysenteron group (yellow and red cracked boletes) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 61,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 48,
+       "confidence": "high"
+      },
+      {
+       "where": "Dierona",
+       "spot": 1397,
+       "lat": 34.825,
+       "lon": 33.1159,
+       "score": 47,
+       "confidence": "high"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Sunday",
+   "confidence": "high",
+   "island": {
+    "median_score": 30,
+    "zones_70_plus": 247,
+    "zones_total": 1647
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "3 km SW of Paphos",
+     "spot": 1008,
+     "lat": 34.7608,
+     "lon": 32.4011,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 93% wet; soil about 13 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 4 more days.",
+     "trees": {},
+     "altitude_m": [
+      3,
+      20
+     ],
+     "inputs": {
+      "fill_pct": 92.6,
+      "soil_temp_c": 12.8,
+      "rain_3d_mm": 15.5,
+      "state": 3.0,
+      "left_days": 4.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 2,
+     "where": "8 km NE of Kinousa",
+     "spot": 1117,
+     "lat": 35.069,
+     "lon": 32.589,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 93% wet; soil about 8 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 1 more day.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      483,
+      935
+     ],
+     "inputs": {
+      "fill_pct": 93.0,
+      "soil_temp_c": 7.8,
+      "rain_3d_mm": 14.1,
+      "state": 3.0,
+      "left_days": 1.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 3,
+     "where": "8 km NW of Kampos",
+     "spot": 1193,
+     "lat": 35.0999,
+     "lon": 32.6801,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 93% wet; soil about 10 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 8 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      238,
+      710
+     ],
+     "inputs": {
+      "fill_pct": 92.8,
+      "soil_temp_c": 10.0,
+      "rain_3d_mm": 18.5,
+      "state": 3.0,
+      "left_days": 8.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 4,
+     "where": "7 km N of Pano Panagia",
+     "spot": 1273,
+     "lat": 34.9818,
+     "lon": 32.6343,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 93% wet; soil about 7 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 1 more day.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      595,
+      1018
+     ],
+     "inputs": {
+      "fill_pct": 92.8,
+      "soil_temp_c": 7.5,
+      "rain_3d_mm": 10.3,
+      "state": 3.0,
+      "left_days": 1.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 5,
+     "where": "4 km S of Xyliatos",
+     "spot": 1574,
+     "lat": 34.9962,
+     "lon": 33.0547,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 93% wet; soil about 8 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      601,
+      973
+     ],
+     "inputs": {
+      "fill_pct": 93.0,
+      "soil_temp_c": 7.8,
+      "rain_3d_mm": 16.1,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    }
+   ],
+   "species": {
+    "aca": {
+     "label": "good conditions for Agaricus campestris (field mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Mar",
+     "top_zones": [
+      {
+       "where": "2 km S of Gourri",
+       "spot": 1578,
+       "lat": 34.9429,
+       "lon": 33.1621,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "bae": {
+     "label": "good conditions for Boletus aereus / edulis (bronze bolete / cep) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 57,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 46,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 45,
+       "confidence": "high"
+      }
+     ]
+    },
+    "cco": {
+     "label": "good conditions for Coprinus comatus (shaggy ink cap) habitat",
+     "in_season": true,
+     "season": "Nov-Apr",
+     "top_zones": [
+      {
+       "where": "2 km S of Gourri",
+       "spot": 1578,
+       "lat": 34.9429,
+       "lon": 33.1621,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "6 km W of Kampos",
+       "spot": 1191,
+       "lat": 35.0595,
+       "lon": 32.6743,
+       "score": 99,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lnu": {
+     "label": "good conditions for Lepista nuda (wood blewit) habitat",
+     "in_season": true,
+     "season": "Nov-Feb",
+     "top_zones": [
+      {
+       "where": "9 km E of Kinousa",
+       "spot": 1113,
+       "lat": 35.0472,
+       "lon": 32.6003,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km NW of Kampos",
+       "spot": 1152,
+       "lat": 35.0564,
+       "lon": 32.7028,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km N of Vavatsinia",
+       "spot": 1406,
+       "lat": 34.9146,
+       "lon": 33.2299,
+       "score": 100,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": true,
+     "season": "Sep-Nov",
+     "top_zones": [
+      {
+       "where": "4 km E of Farmakas",
+       "spot": 1411,
+       "lat": 34.9211,
+       "lon": 33.1733,
+       "score": 35,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Askas",
+       "spot": 1363,
+       "lat": 34.9123,
+       "lon": 33.0712,
+       "score": 27,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Amiantos",
+       "spot": 1375,
+       "lat": 34.9251,
+       "lon": 32.9578,
+       "score": 22,
+       "confidence": "high"
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": true,
+     "season": "Feb-Apr",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Rizokarpaso",
+       "spot": 10,
+       "lat": 35.6107,
+       "lon": 34.4197,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "pfe": {
+     "label": "good conditions for Pleurotus eryngii var. ferulae (fennel king oyster) habitat",
+     "in_season": true,
+     "season": "Oct-Apr",
+     "top_zones": [
+      {
+       "where": "Bellapais",
+       "spot": 374,
+       "lat": 35.3112,
+       "lon": 33.3471,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km N of Agios Chariton",
+       "spot": 559,
+       "lat": 35.3213,
+       "lon": 33.6086,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km SW of Paphos",
+       "spot": 1008,
+       "lat": 34.7608,
+       "lon": 32.4011,
+       "score": 100,
+       "confidence": "high"
+      }
+     ]
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (white brittlegill) habitat",
+     "in_season": true,
+     "season": "Sep-Oct",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "slu": {
+     "label": "good conditions for Suillus (slippery Jacks) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "6 km W of Kampos",
+       "spot": 1191,
+       "lat": 35.0595,
+       "lon": 32.6743,
+       "score": 99,
+       "confidence": "high"
+      }
+     ]
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "4 km S of Xyliatos",
+       "spot": 1574,
+       "lat": 34.9962,
+       "lon": 33.0547,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "7 km N of Pano Panagia",
+       "spot": 1273,
+       "lat": 34.9818,
+       "lon": 32.6343,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "11 km NW of Tsakistra",
+       "spot": 1118,
+       "lat": 35.0658,
+       "lon": 32.6175,
+       "score": 99,
+       "confidence": "high"
+      }
+     ]
+    },
+    "ter": {
+     "label": "good conditions for Terfezia (desert truffle) habitat",
+     "in_season": true,
+     "season": "Feb-Mar",
+     "top_zones": [
+      {
+       "where": "5 km NE of Galinoporni",
+       "spot": 2,
+       "lat": 35.5595,
+       "lon": 34.3392,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "xer": {
+     "label": "good conditions for Xerocomus subtomentosus / chrysenteron group (yellow and red cracked boletes) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 57,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 46,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 45,
+       "confidence": "high"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Monday",
+   "confidence": "high",
+   "island": {
+    "median_score": 27,
+    "zones_70_plus": 150,
+    "zones_total": 1647
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "3 km SW of Paphos",
+     "spot": 1008,
+     "lat": 34.7608,
+     "lon": 32.4011,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 88% wet; soil about 12 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 3 more days.",
+     "trees": {},
+     "altitude_m": [
+      3,
+      20
+     ],
+     "inputs": {
+      "fill_pct": 87.8,
+      "soil_temp_c": 11.9,
+      "rain_3d_mm": 12.9,
+      "state": 3.0,
+      "left_days": 3.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 2,
+     "where": "7 km SE of Pomos",
+     "spot": 1139,
+     "lat": 35.1094,
+     "lon": 32.5948,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 92% wet; soil about 9 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 6 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      298,
+      624
+     ],
+     "inputs": {
+      "fill_pct": 91.7,
+      "soil_temp_c": 9.0,
+      "rain_3d_mm": 17.8,
+      "state": 3.0,
+      "left_days": 6.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km E of Kinousa",
+     "spot": 1131,
+     "lat": 35.0348,
+     "lon": 32.5263,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: ground 88% wet; soil about 10 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 5 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      133,
+      527
+     ],
+     "inputs": {
+      "fill_pct": 87.5,
+      "soil_temp_c": 10.0,
+      "rain_3d_mm": 13.7,
+      "state": 3.0,
+      "left_days": 5.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 4,
+     "where": "Bellapais",
+     "spot": 374,
+     "lat": 35.3112,
+     "lon": 33.3471,
+     "score": 98,
+     "confidence": "high",
+     "why": "Good: ground 94% wet; mushroom clock; season; soil about 9 °C; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 6 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.63,
+      "Other broadleaf": 0.25
+     },
+     "altitude_m": [
+      56,
+      529
+     ],
+     "inputs": {
+      "fill_pct": 93.5,
+      "soil_temp_c": 9.5,
+      "rain_3d_mm": 20.0,
+      "state": 3.0,
+      "left_days": 6.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.74,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 5,
+     "where": "4 km E of Akanthou",
+     "spot": 462,
+     "lat": 35.3814,
+     "lon": 33.7912,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 90% wet; soil about 10 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 6 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      121,
+      558
+     ],
+     "inputs": {
+      "fill_pct": 90.0,
+      "soil_temp_c": 10.4,
+      "rain_3d_mm": 17.7,
+      "state": 3.0,
+      "left_days": 6.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.96,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    }
+   ],
+   "species": {
+    "aca": {
+     "label": "good conditions for Agaricus campestris (field mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Mar",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "bae": {
+     "label": "good conditions for Boletus aereus / edulis (bronze bolete / cep) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 44,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 43,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 34,
+       "confidence": "high"
+      }
+     ]
+    },
+    "cco": {
+     "label": "good conditions for Coprinus comatus (shaggy ink cap) habitat",
+     "in_season": true,
+     "season": "Nov-Apr",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lnu": {
+     "label": "good conditions for Lepista nuda (wood blewit) habitat",
+     "in_season": true,
+     "season": "Nov-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km N of Kampos",
+       "spot": 1150,
+       "lat": 35.075,
+       "lon": 32.7199,
+       "score": 99,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": true,
+     "season": "Sep-Nov",
+     "top_zones": [
+      {
+       "where": "4 km E of Farmakas",
+       "spot": 1411,
+       "lat": 34.9211,
+       "lon": 33.1733,
+       "score": 2,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Askas",
+       "spot": 1363,
+       "lat": 34.9123,
+       "lon": 33.0712,
+       "score": 2,
+       "confidence": "high"
+      },
+      {
+       "where": "Fini",
+       "spot": 1606,
+       "lat": 34.8975,
+       "lon": 32.8385,
+       "score": 1,
+       "confidence": "high"
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": true,
+     "season": "Feb-Apr",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Rizokarpaso",
+       "spot": 10,
+       "lat": 35.6107,
+       "lon": 34.4197,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "pfe": {
+     "label": "good conditions for Pleurotus eryngii var. ferulae (fennel king oyster) habitat",
+     "in_season": true,
+     "season": "Oct-Apr",
+     "top_zones": [
+      {
+       "where": "Bellapais",
+       "spot": 374,
+       "lat": 35.3112,
+       "lon": 33.3471,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km N of Agios Chariton",
+       "spot": 559,
+       "lat": 35.3213,
+       "lon": 33.6086,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km SW of Paphos",
+       "spot": 1008,
+       "lat": 34.7608,
+       "lon": 32.4011,
+       "score": 100,
+       "confidence": "high"
+      }
+     ]
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (white brittlegill) habitat",
+     "in_season": true,
+     "season": "Sep-Oct",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "slu": {
+     "label": "good conditions for Suillus (slippery Jacks) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "4 km S of Xyliatos",
+       "spot": 1574,
+       "lat": 34.9962,
+       "lon": 33.0547,
+       "score": 97,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km W of Kapedes",
+       "spot": 1564,
+       "lat": 34.9767,
+       "lon": 33.2248,
+       "score": 93,
+       "confidence": "high"
+      },
+      {
+       "where": "1 km E of Vavatsinia",
+       "spot": 1418,
+       "lat": 34.8927,
+       "lon": 33.2411,
+       "score": 89,
+       "confidence": "high"
+      }
+     ]
+    },
+    "ter": {
+     "label": "good conditions for Terfezia (desert truffle) habitat",
+     "in_season": true,
+     "season": "Feb-Mar",
+     "top_zones": [
+      {
+       "where": "5 km NE of Galinoporni",
+       "spot": 2,
+       "lat": 35.5595,
+       "lon": 34.3392,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "xer": {
+     "label": "good conditions for Xerocomus subtomentosus / chrysenteron group (yellow and red cracked boletes) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 44,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 43,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 34,
+       "confidence": "high"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tuesday",
+   "confidence": "medium",
+   "island": {
+    "median_score": 22,
+    "zones_70_plus": 87,
+    "zones_total": 1647
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "3 km SW of Paphos",
+     "spot": 1008,
+     "lat": 34.7608,
+     "lon": 32.4011,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 82% wet; soil about 10 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {},
+     "altitude_m": [
+      3,
+      20
+     ],
+     "inputs": {
+      "fill_pct": 82.3,
+      "soil_temp_c": 10.2,
+      "rain_3d_mm": 11.7,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 2,
+     "where": "3 km S of Pomos",
+     "spot": 1135,
+     "lat": 35.1343,
+     "lon": 32.555,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 87% wet; mushroom clock; season; soil about 12 °C; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 6 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.99
+     },
+     "altitude_m": [
+      218,
+      584
+     ],
+     "inputs": {
+      "fill_pct": 87.2,
+      "soil_temp_c": 11.7,
+      "rain_3d_mm": 20.9,
+      "state": 3.0,
+      "left_days": 6.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.98,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 3,
+     "where": "4 km E of Akanthou",
+     "spot": 462,
+     "lat": 35.3814,
+     "lon": 33.7912,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 85% wet; mushroom clock; season; soil about 9 °C; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 5 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      121,
+      558
+     ],
+     "inputs": {
+      "fill_pct": 85.5,
+      "soil_temp_c": 9.3,
+      "rain_3d_mm": 18.1,
+      "state": 3.0,
+      "left_days": 5.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.96,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 4,
+     "where": "2 km E of Kinousa",
+     "spot": 1131,
+     "lat": 35.0348,
+     "lon": 32.5263,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 82% wet; mushroom clock; season; partner trees and tree cover; soil about 8 °C.",
+     "mushroom_clock": "Window open, about 4 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      133,
+      527
+     ],
+     "inputs": {
+      "fill_pct": 82.4,
+      "soil_temp_c": 8.1,
+      "rain_3d_mm": 13.8,
+      "state": 3.0,
+      "left_days": 4.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 0.97,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 5,
+     "where": "Neo Chorio",
+     "spot": 1321,
+     "lat": 35.0316,
+     "lon": 32.367,
+     "score": 96,
+     "confidence": "high",
+     "why": "Good: ground 83% wet; soil about 10 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 4 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.16,
+      "Other broadleaf": 0.6
+     },
+     "altitude_m": [
+      19,
+      216
+     ],
+     "inputs": {
+      "fill_pct": 82.5,
+      "soil_temp_c": 10.4,
+      "rain_3d_mm": 18.0,
+      "state": 3.0,
+      "left_days": 4.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.79,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    }
+   ],
+   "species": {
+    "aca": {
+     "label": "good conditions for Agaricus campestris (field mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Mar",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "bae": {
+     "label": "good conditions for Boletus aereus / edulis (bronze bolete / cep) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 30,
+       "confidence": "high"
+      },
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 26,
+       "confidence": "high"
+      },
+      {
+       "where": "Dierona",
+       "spot": 1397,
+       "lat": 34.825,
+       "lon": 33.1159,
+       "score": 17,
+       "confidence": "high"
+      }
+     ]
+    },
+    "cco": {
+     "label": "good conditions for Coprinus comatus (shaggy ink cap) habitat",
+     "in_season": true,
+     "season": "Nov-Apr",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "3 km S of Pomos",
+       "spot": 1135,
+       "lat": 35.1343,
+       "lon": 32.555,
+       "score": 97,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lnu": {
+     "label": "good conditions for Lepista nuda (wood blewit) habitat",
+     "in_season": true,
+     "season": "Nov-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "Neo Chorio",
+       "spot": 1321,
+       "lat": 35.0316,
+       "lon": 32.367,
+       "score": 95,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": true,
+     "season": "Sep-Nov",
+     "top_zones": [
+      {
+       "where": "5 km W of Tsakistra",
+       "spot": 1160,
+       "lat": 35.0191,
+       "lon": 32.6685,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "Chandria",
+       "spot": 1356,
+       "lat": 34.9405,
+       "lon": 33.0033,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km NE of Ayios Konstantinos",
+       "spot": 1366,
+       "lat": 34.8904,
+       "lon": 33.0824,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": true,
+     "season": "Feb-Apr",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Rizokarpaso",
+       "spot": 10,
+       "lat": 35.6107,
+       "lon": 34.4197,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "pfe": {
+     "label": "good conditions for Pleurotus eryngii var. ferulae (fennel king oyster) habitat",
+     "in_season": true,
+     "season": "Oct-Apr",
+     "top_zones": [
+      {
+       "where": "3 km SW of Paphos",
+       "spot": 1008,
+       "lat": 34.7608,
+       "lon": 32.4011,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km N of Neo Chorio",
+       "spot": 1325,
+       "lat": 35.0533,
+       "lon": 32.3556,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "Karakoumi",
+       "spot": 373,
+       "lat": 35.333,
+       "lon": 33.3359,
+       "score": 93,
+       "confidence": "high"
+      }
+     ]
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (white brittlegill) habitat",
+     "in_season": true,
+     "season": "Sep-Oct",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "slu": {
+     "label": "good conditions for Suillus (slippery Jacks) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "3 km S of Pomos",
+       "spot": 1135,
+       "lat": 35.1343,
+       "lon": 32.555,
+       "score": 97,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "Agirda",
+       "spot": 367,
+       "lat": 35.2993,
+       "lon": 33.273,
+       "score": 82,
+       "confidence": "high"
+      },
+      {
+       "where": "1 km W of Agios Chariton",
+       "spot": 178,
+       "lat": 35.3029,
+       "lon": 33.5913,
+       "score": 79,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km W of Lapithos",
+       "spot": 737,
+       "lat": 35.3342,
+       "lon": 33.1481,
+       "score": 73,
+       "confidence": "high"
+      }
+     ]
+    },
+    "ter": {
+     "label": "good conditions for Terfezia (desert truffle) habitat",
+     "in_season": true,
+     "season": "Feb-Mar",
+     "top_zones": [
+      {
+       "where": "5 km NE of Galinoporni",
+       "spot": 2,
+       "lat": 35.5595,
+       "lon": 34.3392,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "xer": {
+     "label": "good conditions for Xerocomus subtomentosus / chrysenteron group (yellow and red cracked boletes) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 30,
+       "confidence": "high"
+      },
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 26,
+       "confidence": "high"
+      },
+      {
+       "where": "Dierona",
+       "spot": 1397,
+       "lat": 34.825,
+       "lon": 33.1159,
+       "score": 17,
+       "confidence": "high"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Wednesday",
+   "confidence": "medium",
+   "island": {
+    "median_score": 22,
+    "zones_70_plus": 101,
+    "zones_total": 1647
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "3 km SW of Paphos",
+     "spot": 1008,
+     "lat": 34.7608,
+     "lon": 32.4011,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 78% wet; soil about 11 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 1 more day.",
+     "trees": {},
+     "altitude_m": [
+      3,
+      20
+     ],
+     "inputs": {
+      "fill_pct": 77.7,
+      "soil_temp_c": 11.2,
+      "rain_3d_mm": 2.1,
+      "state": 3.0,
+      "left_days": 1.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 2,
+     "where": "2 km E of Kinousa",
+     "spot": 1131,
+     "lat": 35.0348,
+     "lon": 32.5263,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: ground 78% wet; mushroom clock; season; partner trees and tree cover; soil about 9 °C.",
+     "mushroom_clock": "Window open, about 3 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      133,
+      527
+     ],
+     "inputs": {
+      "fill_pct": 77.9,
+      "soil_temp_c": 9.1,
+      "rain_3d_mm": 1.7,
+      "state": 3.0,
+      "left_days": 3.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 3,
+     "where": "6 km S of Kokkina",
+     "spot": 1144,
+     "lat": 35.128,
+     "lon": 32.6119,
+     "score": 99,
+     "confidence": "high",
+     "why": "Good: ground 82% wet; mushroom clock; season; soil about 9 °C; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 5 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      290,
+      615
+     ],
+     "inputs": {
+      "fill_pct": 82.1,
+      "soil_temp_c": 8.9,
+      "rain_3d_mm": 3.3,
+      "state": 3.0,
+      "left_days": 5.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.99,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 4,
+     "where": "4 km E of Akanthou",
+     "spot": 462,
+     "lat": 35.3814,
+     "lon": 33.7912,
+     "score": 96,
+     "confidence": "high",
+     "why": "Good: ground 81% wet; mushroom clock; season; soil about 9 °C; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 4 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      121,
+      558
+     ],
+     "inputs": {
+      "fill_pct": 80.6,
+      "soil_temp_c": 9.0,
+      "rain_3d_mm": 2.3,
+      "state": 3.0,
+      "left_days": 4.0,
+      "rain_dep_pct": 0.1
+     },
+     "factors_0_to_1": {
+      "habitat": 0.96,
+      "water": 1.0,
+      "temperature": 0.99,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 5,
+     "where": "Neo Chorio",
+     "spot": 1321,
+     "lat": 35.0316,
+     "lon": 32.367,
+     "score": 96,
+     "confidence": "high",
+     "why": "Good: ground 78% wet; soil about 12 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 3 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.16,
+      "Other broadleaf": 0.6
+     },
+     "altitude_m": [
+      19,
+      216
+     ],
+     "inputs": {
+      "fill_pct": 78.0,
+      "soil_temp_c": 11.6,
+      "rain_3d_mm": 2.1,
+      "state": 3.0,
+      "left_days": 3.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.79,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    }
+   ],
+   "species": {
+    "aca": {
+     "label": "good conditions for Agaricus campestris (field mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Mar",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "bae": {
+     "label": "good conditions for Boletus aereus / edulis (bronze bolete / cep) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 40,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 40,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 26,
+       "confidence": "high"
+      }
+     ]
+    },
+    "cco": {
+     "label": "good conditions for Coprinus comatus (shaggy ink cap) habitat",
+     "in_season": true,
+     "season": "Nov-Apr",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "6 km S of Kokkina",
+       "spot": 1144,
+       "lat": 35.128,
+       "lon": 32.6119,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 96,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lnu": {
+     "label": "good conditions for Lepista nuda (wood blewit) habitat",
+     "in_season": true,
+     "season": "Nov-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km N of Gerakies",
+       "spot": 1158,
+       "lat": 35.0437,
+       "lon": 32.8164,
+       "score": 96,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": true,
+     "season": "Sep-Nov",
+     "top_zones": [
+      {
+       "where": "5 km W of Tsakistra",
+       "spot": 1160,
+       "lat": 35.0191,
+       "lon": 32.6685,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "Chandria",
+       "spot": 1356,
+       "lat": 34.9405,
+       "lon": 33.0033,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km NE of Ayios Konstantinos",
+       "spot": 1366,
+       "lat": 34.8904,
+       "lon": 33.0824,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": true,
+     "season": "Feb-Apr",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Rizokarpaso",
+       "spot": 10,
+       "lat": 35.6107,
+       "lon": 34.4197,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "pfe": {
+     "label": "good conditions for Pleurotus eryngii var. ferulae (fennel king oyster) habitat",
+     "in_season": true,
+     "season": "Oct-Apr",
+     "top_zones": [
+      {
+       "where": "3 km SW of Paphos",
+       "spot": 1008,
+       "lat": 34.7608,
+       "lon": 32.4011,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km N of Neo Chorio",
+       "spot": 1325,
+       "lat": 35.0533,
+       "lon": 32.3556,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "Karakoumi",
+       "spot": 373,
+       "lat": 35.333,
+       "lon": 33.3359,
+       "score": 93,
+       "confidence": "high"
+      }
+     ]
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (white brittlegill) habitat",
+     "in_season": true,
+     "season": "Sep-Oct",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "slu": {
+     "label": "good conditions for Suillus (slippery Jacks) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "6 km S of Kokkina",
+       "spot": 1144,
+       "lat": 35.128,
+       "lon": 32.6119,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 96,
+       "confidence": "high"
+      }
+     ]
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "5 km NE of Kampos",
+       "spot": 1183,
+       "lat": 35.0687,
+       "lon": 32.7767,
+       "score": 73,
+       "confidence": "high"
+      },
+      {
+       "where": "1 km W of Agios Chariton",
+       "spot": 178,
+       "lat": 35.3029,
+       "lon": 33.5913,
+       "score": 71,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km NW of Ayios Epiphanios",
+       "spot": 1562,
+       "lat": 35.0116,
+       "lon": 33.1003,
+       "score": 71,
+       "confidence": "high"
+      }
+     ]
+    },
+    "ter": {
+     "label": "good conditions for Terfezia (desert truffle) habitat",
+     "in_season": true,
+     "season": "Feb-Mar",
+     "top_zones": [
+      {
+       "where": "5 km NE of Galinoporni",
+       "spot": 2,
+       "lat": 35.5595,
+       "lon": 34.3392,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "xer": {
+     "label": "good conditions for Xerocomus subtomentosus / chrysenteron group (yellow and red cracked boletes) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 40,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 40,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 26,
+       "confidence": "high"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "confidence": "low",
+   "island": {
+    "median_score": 23,
+    "zones_70_plus": 108,
+    "zones_total": 1647
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "7 km SE of Pomos",
+     "spot": 1139,
+     "lat": 35.1094,
+     "lon": 32.5948,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 77% wet; soil about 10 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 3 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      298,
+      624
+     ],
+     "inputs": {
+      "fill_pct": 76.7,
+      "soil_temp_c": 9.6,
+      "rain_3d_mm": 1.1,
+      "state": 3.0,
+      "left_days": 3.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 2,
+     "where": "2 km E of Kinousa",
+     "spot": 1131,
+     "lat": 35.0348,
+     "lon": 32.5263,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: ground 74% wet; soil about 10 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      133,
+      527
+     ],
+     "inputs": {
+      "fill_pct": 73.8,
+      "soil_temp_c": 10.3,
+      "rain_3d_mm": 1.3,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 3,
+     "where": "4 km E of Akanthou",
+     "spot": 462,
+     "lat": 35.3814,
+     "lon": 33.7912,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 76% wet; soil about 10 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 3 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      121,
+      558
+     ],
+     "inputs": {
+      "fill_pct": 76.5,
+      "soil_temp_c": 10.1,
+      "rain_3d_mm": 1.3,
+      "state": 3.0,
+      "left_days": 3.0,
+      "rain_dep_pct": 2.4
+     },
+     "factors_0_to_1": {
+      "habitat": 0.96,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 4,
+     "where": "Bellapais",
+     "spot": 374,
+     "lat": 35.3112,
+     "lon": 33.3471,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 78% wet; mushroom clock; season; soil about 9 °C; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 3 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.63,
+      "Other broadleaf": 0.25
+     },
+     "altitude_m": [
+      56,
+      529
+     ],
+     "inputs": {
+      "fill_pct": 78.2,
+      "soil_temp_c": 9.0,
+      "rain_3d_mm": 1.0,
+      "state": 3.0,
+      "left_days": 3.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.74,
+      "water": 1.0,
+      "temperature": 0.98,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 5,
+     "where": "Neo Chorio",
+     "spot": 1321,
+     "lat": 35.0316,
+     "lon": 32.367,
+     "score": 96,
+     "confidence": "high",
+     "why": "Good: ground 75% wet; soil about 13 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.16,
+      "Other broadleaf": 0.6
+     },
+     "altitude_m": [
+      19,
+      216
+     ],
+     "inputs": {
+      "fill_pct": 74.6,
+      "soil_temp_c": 12.6,
+      "rain_3d_mm": 1.8,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.79,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    }
+   ],
+   "species": {
+    "aca": {
+     "label": "good conditions for Agaricus campestris (field mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Mar",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "bae": {
+     "label": "good conditions for Boletus aereus / edulis (bronze bolete / cep) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 52,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 46,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 40,
+       "confidence": "high"
+      }
+     ]
+    },
+    "cco": {
+     "label": "good conditions for Coprinus comatus (shaggy ink cap) habitat",
+     "in_season": true,
+     "season": "Nov-Apr",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lnu": {
+     "label": "good conditions for Lepista nuda (wood blewit) habitat",
+     "in_season": true,
+     "season": "Nov-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km N of Gerakies",
+       "spot": 1158,
+       "lat": 35.0437,
+       "lon": 32.8164,
+       "score": 96,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": true,
+     "season": "Sep-Nov",
+     "top_zones": [
+      {
+       "where": "8 km W of Tsakistra",
+       "spot": 1166,
+       "lat": 35.0223,
+       "lon": 32.6401,
+       "score": 2,
+       "confidence": "high"
+      },
+      {
+       "where": "1 km S of Lemithou",
+       "spot": 1636,
+       "lat": 34.9411,
+       "lon": 32.816,
+       "score": 1,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Farmakas",
+       "spot": 1411,
+       "lat": 34.9211,
+       "lon": 33.1733,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": true,
+     "season": "Feb-Apr",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Rizokarpaso",
+       "spot": 10,
+       "lat": 35.6107,
+       "lon": 34.4197,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "pfe": {
+     "label": "good conditions for Pleurotus eryngii var. ferulae (fennel king oyster) habitat",
+     "in_season": true,
+     "season": "Oct-Apr",
+     "top_zones": [
+      {
+       "where": "Bellapais",
+       "spot": 374,
+       "lat": 35.3112,
+       "lon": 33.3471,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km N of Neo Chorio",
+       "spot": 1325,
+       "lat": 35.0533,
+       "lon": 32.3556,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "1 km SW of Temvria",
+       "spot": 1526,
+       "lat": 35.0155,
+       "lon": 32.8845,
+       "score": 100,
+       "confidence": "high"
+      }
+     ]
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (white brittlegill) habitat",
+     "in_season": true,
+     "season": "Sep-Oct",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "slu": {
+     "label": "good conditions for Suillus (slippery Jacks) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "1 km W of Agios Chariton",
+       "spot": 178,
+       "lat": 35.3029,
+       "lon": 33.5913,
+       "score": 82,
+       "confidence": "medium"
+      },
+      {
+       "where": "5 km NE of Kampos",
+       "spot": 1183,
+       "lat": 35.0687,
+       "lon": 32.7767,
+       "score": 73,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km SE of Ayios Epiphanios",
+       "spot": 1559,
+       "lat": 34.9865,
+       "lon": 33.1398,
+       "score": 73,
+       "confidence": "high"
+      }
+     ]
+    },
+    "ter": {
+     "label": "good conditions for Terfezia (desert truffle) habitat",
+     "in_season": true,
+     "season": "Feb-Mar",
+     "top_zones": [
+      {
+       "where": "5 km NE of Galinoporni",
+       "spot": 2,
+       "lat": 35.5595,
+       "lon": 34.3392,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "xer": {
+     "label": "good conditions for Xerocomus subtomentosus / chrysenteron group (yellow and red cracked boletes) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 52,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 46,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 40,
+       "confidence": "high"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "confidence": "low",
+   "island": {
+    "median_score": 23,
+    "zones_70_plus": 109,
+    "zones_total": 1647
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "7 km SE of Pomos",
+     "spot": 1139,
+     "lat": 35.1094,
+     "lon": 32.5948,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: partner trees and tree cover; ground 80% wet; soil about 11 °C; mushroom clock; season.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      298,
+      624
+     ],
+     "inputs": {
+      "fill_pct": 79.7,
+      "soil_temp_c": 10.8,
+      "rain_3d_mm": 4.3,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 2,
+     "where": "2 km E of Kinousa",
+     "spot": 1131,
+     "lat": 35.0348,
+     "lon": 32.5263,
+     "score": 100,
+     "confidence": "high",
+     "why": "Good: ground 77% wet; soil about 12 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 1 more day.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      133,
+      527
+     ],
+     "inputs": {
+      "fill_pct": 77.3,
+      "soil_temp_c": 11.6,
+      "rain_3d_mm": 4.5,
+      "state": 3.0,
+      "left_days": 1.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 1.0,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 3,
+     "where": "Bellapais",
+     "spot": 374,
+     "lat": 35.3112,
+     "lon": 33.3471,
+     "score": 98,
+     "confidence": "high",
+     "why": "Good: ground 74% wet; soil about 11 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.63,
+      "Other broadleaf": 0.25
+     },
+     "altitude_m": [
+      56,
+      529
+     ],
+     "inputs": {
+      "fill_pct": 74.0,
+      "soil_temp_c": 10.7,
+      "rain_3d_mm": 0.4,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 0.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.74,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 4,
+     "where": "4 km E of Akanthou",
+     "spot": 462,
+     "lat": 35.3814,
+     "lon": 33.7912,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 73% wet; soil about 11 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      121,
+      558
+     ],
+     "inputs": {
+      "fill_pct": 72.8,
+      "soil_temp_c": 11.2,
+      "rain_3d_mm": 1.2,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 7.9
+     },
+     "factors_0_to_1": {
+      "habitat": 0.96,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 5,
+     "where": "2 km SE of Trapeza",
+     "spot": 173,
+     "lat": 35.2945,
+     "lon": 33.489,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 77% wet; soil about 10 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.99
+     },
+     "altitude_m": [
+      139,
+      634
+     ],
+     "inputs": {
+      "fill_pct": 77.1,
+      "soil_temp_c": 9.9,
+      "rain_3d_mm": 0.3,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 6.6
+     },
+     "factors_0_to_1": {
+      "habitat": 0.96,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    }
+   ],
+   "species": {
+    "aca": {
+     "label": "good conditions for Agaricus campestris (field mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Mar",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "bae": {
+     "label": "good conditions for Boletus aereus / edulis (bronze bolete / cep) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 62,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 51,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 48,
+       "confidence": "high"
+      }
+     ]
+    },
+    "cco": {
+     "label": "good conditions for Coprinus comatus (shaggy ink cap) habitat",
+     "in_season": true,
+     "season": "Nov-Apr",
+     "top_zones": [
+      {
+       "where": "2 km W of Pileri",
+       "spot": 701,
+       "lat": 35.2874,
+       "lon": 33.199,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Pentalia",
+       "spot": 1268,
+       "lat": 34.8387,
+       "lon": 32.6283,
+       "score": 98,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lnu": {
+     "label": "good conditions for Lepista nuda (wood blewit) habitat",
+     "in_season": true,
+     "season": "Nov-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km N of Gerakies",
+       "spot": 1158,
+       "lat": 35.0437,
+       "lon": 32.8164,
+       "score": 96,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": true,
+     "season": "Sep-Nov",
+     "top_zones": [
+      {
+       "where": "8 km W of Tsakistra",
+       "spot": 1166,
+       "lat": 35.0223,
+       "lon": 32.6401,
+       "score": 6,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Farmakas",
+       "spot": 1411,
+       "lat": 34.9211,
+       "lon": 33.1733,
+       "score": 6,
+       "confidence": "high"
+      },
+      {
+       "where": "1 km S of Lemithou",
+       "spot": 1636,
+       "lat": 34.9411,
+       "lon": 32.816,
+       "score": 6,
+       "confidence": "high"
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": true,
+     "season": "Feb-Apr",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Rizokarpaso",
+       "spot": 10,
+       "lat": 35.6107,
+       "lon": 34.4197,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "pfe": {
+     "label": "good conditions for Pleurotus eryngii var. ferulae (fennel king oyster) habitat",
+     "in_season": true,
+     "season": "Oct-Apr",
+     "top_zones": [
+      {
+       "where": "Bellapais",
+       "spot": 374,
+       "lat": 35.3112,
+       "lon": 33.3471,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km N of Agios Chariton",
+       "spot": 559,
+       "lat": 35.3213,
+       "lon": 33.6086,
+       "score": 100,
+       "confidence": "medium"
+      },
+      {
+       "where": "3 km N of Neo Chorio",
+       "spot": 1325,
+       "lat": 35.0533,
+       "lon": 32.3556,
+       "score": 100,
+       "confidence": "high"
+      }
+     ]
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (white brittlegill) habitat",
+     "in_season": true,
+     "season": "Sep-Oct",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "slu": {
+     "label": "good conditions for Suillus (slippery Jacks) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "1 km W of Agios Chariton",
+       "spot": 178,
+       "lat": 35.3029,
+       "lon": 33.5913,
+       "score": 82,
+       "confidence": "medium"
+      },
+      {
+       "where": "2 km SE of Ayios Epiphanios",
+       "spot": 1559,
+       "lat": 34.9865,
+       "lon": 33.1398,
+       "score": 73,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Kampos",
+       "spot": 1183,
+       "lat": 35.0687,
+       "lon": 32.7767,
+       "score": 73,
+       "confidence": "high"
+      }
+     ]
+    },
+    "ter": {
+     "label": "good conditions for Terfezia (desert truffle) habitat",
+     "in_season": true,
+     "season": "Feb-Mar",
+     "top_zones": [
+      {
+       "where": "5 km NE of Galinoporni",
+       "spot": 2,
+       "lat": 35.5595,
+       "lon": 34.3392,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "xer": {
+     "label": "good conditions for Xerocomus subtomentosus / chrysenteron group (yellow and red cracked boletes) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 62,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km W of Flasou",
+       "spot": 1555,
+       "lat": 35.0623,
+       "lon": 32.8336,
+       "score": 51,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NW of Neo Chorio",
+       "spot": 1324,
+       "lat": 35.0564,
+       "lon": 32.3271,
+       "score": 48,
+       "confidence": "high"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "confidence": "low",
+   "island": {
+    "median_score": 20,
+    "zones_70_plus": 58,
+    "zones_total": 1647
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "6 km S of Kokkina",
+     "spot": 1144,
+     "lat": 35.128,
+     "lon": 32.6119,
+     "score": 99,
+     "confidence": "high",
+     "why": "Good: ground 77% wet; soil about 11 °C; season; mushroom clock; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      290,
+      615
+     ],
+     "inputs": {
+      "fill_pct": 77.1,
+      "soil_temp_c": 11.0,
+      "rain_3d_mm": 5.6,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 1.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.99,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 2,
+     "where": "4 km E of Akanthou",
+     "spot": 462,
+     "lat": 35.3814,
+     "lon": 33.7912,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 70% wet; soil about 12 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 1 more day.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      121,
+      558
+     ],
+     "inputs": {
+      "fill_pct": 70.0,
+      "soil_temp_c": 12.2,
+      "rain_3d_mm": 1.8,
+      "state": 3.0,
+      "left_days": 1.0,
+      "rain_dep_pct": 13.7
+     },
+     "factors_0_to_1": {
+      "habitat": 0.96,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km SE of Trapeza",
+     "spot": 173,
+     "lat": 35.2945,
+     "lon": 33.489,
+     "score": 97,
+     "confidence": "high",
+     "why": "Good: ground 73% wet; soil about 11 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 1 more day.",
+     "trees": {
+      "Calabrian pine (likely)": 0.99
+     },
+     "altitude_m": [
+      139,
+      634
+     ],
+     "inputs": {
+      "fill_pct": 73.5,
+      "soil_temp_c": 10.8,
+      "rain_3d_mm": 0.9,
+      "state": 3.0,
+      "left_days": 1.0,
+      "rain_dep_pct": 13.0
+     },
+     "factors_0_to_1": {
+      "habitat": 0.96,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 4,
+     "where": "5 km SW of Ampelikou",
+     "spot": 1187,
+     "lat": 35.0905,
+     "lon": 32.7655,
+     "score": 96,
+     "confidence": "high",
+     "why": "Good: ground 72% wet; soil about 10 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 1 more day.",
+     "trees": {
+      "Calabrian pine (likely)": 0.99
+     },
+     "altitude_m": [
+      264,
+      757
+     ],
+     "inputs": {
+      "fill_pct": 72.2,
+      "soil_temp_c": 10.4,
+      "rain_3d_mm": 3.0,
+      "state": 3.0,
+      "left_days": 1.0,
+      "rain_dep_pct": 5.6
+     },
+     "factors_0_to_1": {
+      "habitat": 0.96,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    },
+    {
+     "rank": 5,
+     "where": "2 km S of Agios Amvrosios",
+     "spot": 176,
+     "lat": 35.3247,
+     "lon": 33.5803,
+     "score": 96,
+     "confidence": "medium",
+     "why": "Good: ground 70% wet; soil about 11 °C; mushroom clock; season; partner trees and tree cover.",
+     "mushroom_clock": "Window open, about 2 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.97
+     },
+     "altitude_m": [
+      119,
+      551
+     ],
+     "inputs": {
+      "fill_pct": 70.5,
+      "soil_temp_c": 10.9,
+      "rain_3d_mm": 0.6,
+      "state": 3.0,
+      "left_days": 2.0,
+      "rain_dep_pct": 45.3
+     },
+     "factors_0_to_1": {
+      "habitat": 0.93,
+      "water": 1.0,
+      "temperature": 1.0,
+      "cycle": 1.0,
+      "prior": 1.0
+     }
+    }
+   ],
+   "species": {
+    "aca": {
+     "label": "good conditions for Agaricus campestris (field mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Mar",
+     "top_zones": [
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "medium"
+      },
+      {
+       "where": "1 km S of Orga",
+       "spot": 618,
+       "lat": 35.3473,
+       "lon": 33.0343,
+       "score": 96,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km W of Syrianochori",
+       "spot": 748,
+       "lat": 35.2174,
+       "lon": 32.914,
+       "score": 96,
+       "confidence": "medium"
+      }
+     ]
+    },
+    "bae": {
+     "label": "good conditions for Boletus aereus / edulis (bronze bolete / cep) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 63,
+       "confidence": "high"
+      },
+      {
+       "where": "6 km S of Ampelikou",
+       "spot": 1184,
+       "lat": 35.0655,
+       "lon": 32.8052,
+       "score": 44,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km SE of Pano Panagia",
+       "spot": 1251,
+       "lat": 34.8947,
+       "lon": 32.6796,
+       "score": 37,
+       "confidence": "high"
+      }
+     ]
+    },
+    "cco": {
+     "label": "good conditions for Coprinus comatus (shaggy ink cap) habitat",
+     "in_season": true,
+     "season": "Nov-Apr",
+     "top_zones": [
+      {
+       "where": "2 km NW of Nikitari",
+       "spot": 1546,
+       "lat": 35.0867,
+       "lon": 32.9815,
+       "score": 98,
+       "confidence": "medium"
+      },
+      {
+       "where": "1 km S of Orga",
+       "spot": 618,
+       "lat": 35.3473,
+       "lon": 33.0343,
+       "score": 96,
+       "confidence": "high"
+      },
+      {
+       "where": "3 km W of Syrianochori",
+       "spot": 748,
+       "lat": 35.2174,
+       "lon": 32.914,
+       "score": 96,
+       "confidence": "medium"
+      }
+     ]
+    },
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "6 km S of Kokkina",
+       "spot": 1144,
+       "lat": 35.128,
+       "lon": 32.6119,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      },
+      {
+       "where": "Bellapais",
+       "spot": 374,
+       "lat": 35.3112,
+       "lon": 33.3471,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lnu": {
+     "label": "good conditions for Lepista nuda (wood blewit) habitat",
+     "in_season": true,
+     "season": "Nov-Feb",
+     "top_zones": [
+      {
+       "where": "7 km SE of Pomos",
+       "spot": 1139,
+       "lat": 35.1094,
+       "lon": 32.5948,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km E of Kinousa",
+       "spot": 1131,
+       "lat": 35.0348,
+       "lon": 32.5263,
+       "score": 100,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km N of Gerakies",
+       "spot": 1158,
+       "lat": 35.0437,
+       "lon": 32.8164,
+       "score": 96,
+       "confidence": "high"
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": true,
+     "season": "Sep-Nov",
+     "top_zones": [
+      {
+       "where": "8 km W of Tsakistra",
+       "spot": 1166,
+       "lat": 35.0223,
+       "lon": 32.6401,
+       "score": 7,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Farmakas",
+       "spot": 1411,
+       "lat": 34.9211,
+       "lon": 33.1733,
+       "score": 6,
+       "confidence": "high"
+      },
+      {
+       "where": "1 km S of Lemithou",
+       "spot": 1636,
+       "lat": 34.9411,
+       "lon": 32.816,
+       "score": 5,
+       "confidence": "high"
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": true,
+     "season": "Feb-Apr",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Rizokarpaso",
+       "spot": 10,
+       "lat": 35.6107,
+       "lon": 34.4197,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "pfe": {
+     "label": "good conditions for Pleurotus eryngii var. ferulae (fennel king oyster) habitat",
+     "in_season": true,
+     "season": "Oct-Apr",
+     "top_zones": [
+      {
+       "where": "2 km N of Agios Chariton",
+       "spot": 559,
+       "lat": 35.3213,
+       "lon": 33.6086,
+       "score": 100,
+       "confidence": "medium"
+      },
+      {
+       "where": "Karakoumi",
+       "spot": 373,
+       "lat": 35.333,
+       "lon": 33.3359,
+       "score": 73,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km S of Panagra",
+       "spot": 730,
+       "lat": 35.3222,
+       "lon": 33.074,
+       "score": 71,
+       "confidence": "high"
+      }
+     ]
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (white brittlegill) habitat",
+     "in_season": true,
+     "season": "Sep-Oct",
+     "top_zones": [
+      {
+       "where": "5 km W of Rizokarpaso",
+       "spot": 0,
+       "lat": 35.5813,
+       "lon": 34.3283,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "slu": {
+     "label": "good conditions for Suillus (slippery Jacks) habitat",
+     "in_season": true,
+     "season": "Oct-Feb",
+     "top_zones": [
+      {
+       "where": "6 km S of Kokkina",
+       "spot": 1144,
+       "lat": 35.128,
+       "lon": 32.6119,
+       "score": 99,
+       "confidence": "high"
+      },
+      {
+       "where": "4 km E of Akanthou",
+       "spot": 462,
+       "lat": 35.3814,
+       "lon": 33.7912,
+       "score": 97,
+       "confidence": "high"
+      },
+      {
+       "where": "Bellapais",
+       "spot": 374,
+       "lat": 35.3112,
+       "lon": 33.3471,
+       "score": 97,
+       "confidence": "high"
+      }
+     ]
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "1 km W of Agios Chariton",
+       "spot": 178,
+       "lat": 35.3029,
+       "lon": 33.5913,
+       "score": 82,
+       "confidence": "medium"
+      },
+      {
+       "where": "5 km NE of Kampos",
+       "spot": 1183,
+       "lat": 35.0687,
+       "lon": 32.7767,
+       "score": 73,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NW of Ardana",
+       "spot": 436,
+       "lat": 35.3711,
+       "lon": 33.8762,
+       "score": 69,
+       "confidence": "high"
+      }
+     ]
+    },
+    "ter": {
+     "label": "good conditions for Terfezia (desert truffle) habitat",
+     "in_season": true,
+     "season": "Feb-Mar",
+     "top_zones": [
+      {
+       "where": "5 km NE of Galinoporni",
+       "spot": 2,
+       "lat": 35.5595,
+       "lon": 34.3392,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km NE of Rizokarpaso",
+       "spot": 8,
+       "lat": 35.6325,
+       "lon": 34.4088,
+       "score": 0,
+       "confidence": "high"
+      },
+      {
+       "where": "2 km NE of Agia Triada",
+       "spot": 28,
+       "lat": 35.5519,
+       "lon": 34.2369,
+       "score": 0,
+       "confidence": "high"
+      }
+     ]
+    },
+    "xer": {
+     "label": "good conditions for Xerocomus subtomentosus / chrysenteron group (yellow and red cracked boletes) habitat",
+     "in_season": true,
+     "season": "Oct-Nov",
+     "top_zones": [
+      {
+       "where": "7 km N of Kampos",
+       "spot": 1176,
+       "lat": 35.0968,
+       "lon": 32.7086,
+       "score": 63,
+       "confidence": "high"
+      },
+      {
+       "where": "6 km S of Ampelikou",
+       "spot": 1184,
+       "lat": 35.0655,
+       "lon": 32.8052,
+       "score": 44,
+       "confidence": "high"
+      },
+      {
+       "where": "5 km SE of Pano Panagia",
+       "spot": 1251,
+       "lat": 34.8947,
+       "lon": 32.6796,
+       "score": 37,
+       "confidence": "high"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "species_note": "Species scores say 'good conditions for [species] habitat', never that the species is there. In the edge months of its season a species scores lower; further out it scores zero."
+}
